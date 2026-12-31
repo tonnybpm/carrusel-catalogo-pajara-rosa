@@ -1,0 +1,1 @@
+# carrusel-catalogo-pajara-rosa
